@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untuk Mbek 💌</title>
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Quicksand:wght@400;600&display=swap');
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+body{
+font-family:'Quicksand',sans-serif;
+background:#f7efe8;
+color:#4a3b35;
+overflow-x:hidden;
+}
+
+
+
+section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px 20px;
+}
+
+
+
+.card{
+
+max-width:800px;
+
+background:rgba(255,255,255,.85);
+
+padding:45px;
+
+border-radius:35px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+opacity:0;
+
+transform:translateY(50px);
+
+transition:1s;
+
+}
+
+
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+
+h1,h2{
+
+font-family:'Caveat',cursive;
+
+color:#bd7180;
+
+}
+
+
+
+h1{
+
+font-size:65px;
+
+}
+
+
+
+h2{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+}
+
+
+
+p{
+
+font-size:17px;
+
+line-height:2;
+
+}
+
+
+
+.note{
+
+background:#fff0f3;
+
+color:#4a3b35;
+
+padding:20px;
+
+border-radius:20px;
+
+margin-top:25px;
+
+font-style:italic;
+
+}
+
+
+
+.cover{
+
+background:
+linear-gradient(135deg,#ffdbe3,#f7efe8,#dcebd5);
+
+text-align:center;
+
+}
+
+
+
+.end{
+
+background:#253047;
+
+color:white;
+
+}
+
+
+
+.end .card{
+
+background:rgba(255,255,255,.12);
+
+}
+
+
+
+.end .note{
+
+background:#fff0f3;
+
+color:#4a3b35;
+
+}
+
+
+
+
+.intro{
+
+height:100vh;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+background:
+
+linear-gradient(135deg,#ffdbe3,#f7efe8,#dcebd5);
+
+padding:30px;
+
+}
+
+
+
+.intro h1{
+
+font-family:'Caveat',cursive;
+
+font-size:55px;
+
+}
+
+
+
+.intro button{
+
+margin-top:30px;
+
+padding:15px 35px;
+
+border:none;
+
+border-radius:30px;
+
+background:#bd7180;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+}
+
+
+
+#surat{
+
+display:none;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+
+<div class="intro">
+
+
+<h1>Aku bikinin sesuatu buat kamu :)</h1>
+
+
+<p>
+
+Ada sedikit hal yang pengen aku sampaikan.
+
+<br>
+
+Buka pelan-pelan ya 🌙💌
+
+</p>
+
+
+
+<button onclick="bukaSurat()">
+
+Buka Surat ✨
+
+</button>
+
+
+</div>
+
+
+
+
+<div id="surat">
+
+
+
+<section class="cover">
+
+
+<div class="card show">
+
+
+<h1>Mbek, sini bentar 💌</h1>
+
+
+<p>
+
+Aku pengen cerita sesuatu.
+
+<br><br>
+
+Scroll pelan-pelan ya :)
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<div class="card">
+
+
+<h2>Ada banyak orang...</h2>
+
+
+<p>
+
+
+Ada banyak orang yang kita temui dalam hidup.
+
+Sebagian hanya lewat seperti angin,
+sebagian lagi tinggal lebih lama dari yang pernah kita bayangkan.
+
+<br><br>
+
+Waktu pertama kali ketemu kamu saat MPLS,
+kesan pertamaku agak berbeda.
+
+<br><br>
+
+Kamu itu orangnya asik (asik sendiri), humble dan ada sesuatu yang membuat kamu berbeda dari orang lain.
+
+<br><br>
+
+Hal kecil yang terjadi saat MPLS mungkin buat orang lain cuma kejadian biasa.
+
+Tapi lucunya, dari hal-hal kecil itulah semuanya dimulai.
+
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<div class="card">
+
+
+<h2>Kenapa aku ngajak duduk?</h2>
+
+
+<p>
+
+
+Aku gak tau kenapa waktu itu ngajak kamu duduk bareng.
+
+Padahal aku bukan tipe orang yang gampang ngajak orang yang baru aku kenal buat jadi teman sebangku.
+
+<br><br>
+
+Tapi entah kenapa,
+hari itu rasanya beda.
+
+<br><br>
+
+Mungkin karena aku berpikir...
+
+
+</p>
+
+
+<div class="note">
+
+"Kayaknya nih orang boleh juga"
+
+</div>
+
+
+</div>
+
+
+</section>
+<section>
+
+
+<div class="card">
+
+
+<h2>Lab ala-ala 😭</h2>
+
+
+<p>
+
+Sampai ada waktu dimana aku ngajak kamu ke lab.
+
+Jujur, isi kepalaku rame.
+
+<br><br>
+
+"Bisa nih dia jadi temen aku"
+
+<br>
+
+"Bisa nih kita ngobrol lagi"
+
+<br>
+
+"Kok aku ngerasa nyambung ya"
+
+<br><br>
+
+Di saat yang sama aku juga kepikiran...
+
+<br><br>
+
+"Emang dia mau jadi temen ku"
+
+<br>
+
+"Aduh kalau dia ngerasa gak nyambung, ngerasa gak nyaman, pengen pulang gimana"
+
+<br><br>
+
+Itu yang aku pikirin waktu pertama kali di lab ala-ala.
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<div class="card">
+
+
+<h2>Obrolan yang ternyata berarti</h2>
+
+
+<p>
+
+Habis dari situ aku anggap semuanya berjalan kayak biasanya.
+
+Sampai di waktu kita bisa ngobrol di luar.
+
+<br><br>
+
+Alasan kenapa aku sering nanya banyak hal ke kamu.
+
+Bukan karena gak ada kerjaan.
+
+<br><br>
+
+Tapi karena aku ingin tau cara kamu merespon,
+cara kamu melihat dunia,
+cara kamu berpikir,
+dan hal-hal yang membuatmu menjadi dirimu sendiri.
+
+<br><br>
+
+Dan tanpa sadar,
+dari semua percakapan itu kamu merubah pandanganku tentang komunikasi.
+
+</p>
+
+
+<div class="note">
+
+"Ternyata ngobrol dengan orang yang tepat itu menyenangkan."
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<div class="card">
+
+
+<h2>Kelas 11</h2>
+
+
+<p>
+
+Kalau kelas 10 adalah awal sebuah cerita,
+maka kelas 11 ini mengajarkanku bahwa tidak semua cerita berjalan dengan cara yang sama.
+
+<br><br>
+
+Awalnya aku gak sadar.
+
+Semuanya terasa biasa saja.
+
+Tapi semakin lama,
+ada beberapa kepingan yang perlahan hilang,
+seperti puzzle yang tidak lagi tersusun dengan bentuk yang sama.
+
+<br><br>
+
+Bukan orangnya.
+
+<br>
+
+Bukan pertemanannya.
+
+<br>
+
+Hanya momen-momen kecil yang dulu sering hadir tanpa perlu dicari.
+
+<br><br>
+
+Namanya juga beda kelas,
+beda mapel,
+beda ekskul lagi.
+
+Pasti beda momen.
+
+<br><br>
+
+Jujur, sedih sih waktu sadar ada beberapa hal yang gak lagi sama seperti dulu.
+
+Tapi aku rasa itu bukan hal yang buruk.
+
+<br><br>
+
+Karena jarak bukan menjadi penghalang.
+
+Dan jarak tidak selalu memisahkan.
+
+Kadang jarak hanya mengajarkan bahwa setiap pertemuan memiliki bentuk yang berbeda di setiap waktunya.
+
+</p>
+
+
+<div class="note">
+
+"Waktu mungkin mengurangi banyak momen,
+tapi tidak mengurangi arti dari orang yang ada di dalamnya."
+
+
+
+</div>
+<br><br>
+
+
+Aku juga ngeliat kamu sekarang beda.
+Bukan berubah menjadi orang lain, hanya terlihat sedikit capek.
+Aku mungkin gak tau ceritanya, tapi aku berharap kamu baik-baik saja.
+
+Aku percaya di balik itu semua ada sesuatu hal yang gak pernah kita tau. Kita gak pernah tau kenapa semuanya bisa terjadi dan kita juga gak pernah tau gimana ke depannya tapi satu hal yang harus kamu tau aku bersyukur banget bisa ketemu temen kayak kamu.
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<div class="card">
+
+
+<h2>Ada satu hal yang belum pernah aku bilang</h2>
+
+
+<p>
+
+Mungkin selama 2 tahun ini aku masih sedikit ngebatasi diri ke kamu.
+
+Masih ada yang namanya jaim.
+
+Masih jaga image.
+
+<br><br>
+
+Gak cerita ke kamu dan kadang mikir:
+
+"Kenapa ya?"
+
+Padahal ke orang lain nggak.
+
+<br><br>
+
+Kenapa aku sering ke bawah?
+
+Kenapa aku selalu nyempetin waktu walau cuma sebentar?
+
+</p>
+
+
+<div class="note">
+
+Karena kamu temanku.
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<div class="card">
+
+
+<h2>Thank you, Mbek 🐑</h2>
+
+
+<p>
+
+Makasih ya udah mau ngeluangin waktu kamu buat diajak keluar.
+
+Buat ngobrol yang ga penting.
+
+Dengerin cerita yang ga penting.
+
+Mau direpotin.
+
+<br><br>
+
+Makasih udah mau baca ini.
+
+<br><br>
+
+Maaf kalau aku kadang ganggu.
+
+Maaf kalau sering datang ke kelasmu.
+
+Maaf kalau belum jadi temen yang baik.
+
+<br><br>
+
+Asing sama teman sendiri itu nggak enak, mbek.
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section class="end">
+
+
+<div class="card">
+
+
+<h2>Untuk cerita yang masih berjalan ⭐</h2>
+
+
+<p>
+
+Aku nggak tahu cerita ini akan ke mana.
+
+Aku juga gak tahu sampai sejauh apa cerita ini akan berjalan.
+
+<br><br>
+
+Tapi aku berharap kamu tetap jadi bintang yang paling bersinar.
+
+Diantara bintang lainnya.
+
+<br><br>
+
+Kehadiranmu berarti untuk orang lain.
+
+<br><br>
+
+Seperti yang aku bilang:
+
+</p>
+
+
+<div class="note">
+
+"I would rather walk with a friend in the dark, than alone in the light."
+
+<br><br>
+
+Thank you for being a good listener and friend to me.
+
+</div>
+
+
+<h1>— Spanlas 💌</h1>
+
+
+</div>
+
+
+</section>
+
+
+</div>
+
+
+
+<script>
+
+
+const cards = document.querySelectorAll(".card");
+
+
+function muncul(){
+
+cards.forEach(card => {
+
+const posisi = card.getBoundingClientRect().top;
+
+if(posisi < window.innerHeight - 100){
+card.classList.add("show");
+}
+
+});
+
+}
+
+
+window.addEventListener("scroll", muncul);
+muncul();
+
+
+
+function bukaSurat(){
+
+document.querySelector(".intro").style.display = "none";
+document.querySelector("#surat").style.display = "block";
+
+}
+
+
+</script>
+
+
+</body>
+</html>
